@@ -49,7 +49,7 @@ if len(data) > 64 * 1024:
     stop('달라진 점이 너무 깁니다.')
 open(os.path.join(folder, 'update.json'), 'wb').write(data)
 items = re.split(r'(?m)^\d+\.\d+\.\d+ .*$', news)[1].strip()
-open(os.path.join(folder, 'notes.md'), 'w', encoding='utf-8').write('`DesktopCalendar.exe`를 누르면 내려받습니다.\n\n' + items + '\n')
+open(os.path.join(folder, 'notes.md'), 'w', encoding='utf-8').write('`DesktopCalendar.exe`를 누르면 내려받습니다. 내려받거나 켤 때 막히면 [이렇게 하세요](https://github.com/jerry5026-dotcom/desktop-calendar#내려받거나-켤-때-막히면).\n\n' + items + '\n')
 if 'GITHUB_OUTPUT' in os.environ:
     open(os.environ['GITHUB_OUTPUT'], 'a').write('version=' + version + '\n')
 print('준비됨', version, date, len(exe), '바이트')
