@@ -24,4 +24,4 @@ jobs:
             exit 1
           fi
           gh release create "v$VERSION" next/DesktopCalendar.exe next/update.json --title "바탕화면 캘린더 v$VERSION" --notes-file next/notes.md --latest
-          echo "**v$VERSION 배포를 마쳤습니다.** 켜져 있는 위젯은 ‘위젯 설정’을 열 때, 그리고 하루에 한 번 새 버전을 확인합니다." >> "$GITHUB_STEP_SUMMARY"
+          echo "**v$VERSION 배포를 마쳤습니다.** 켜져 있는 위젯에는 늦어도 하루 안에 ‘새 버전이 나왔습니다’가 저절로 뜹니다. 바로 보려면 위젯에서 ‘위젯 설정’을 여세요. 안 보이면 10분 뒤에 다시 열어 보세요." >> "$GITHUB_STEP_SUMMARY"
