@@ -1,6 +1,6 @@
 # 바탕화면 캘린더
 
-구글 캘린더의 일정과 할 일을 윈도우 바탕화면에서 바로 보고 고치는 위젯입니다.
+구글 캘린더의 일정과 할 일을 윈도우 바탕화면에서 관리할 수 있는 위젯입니다.
 
 <p><a href="https://github.com/jerry5026-dotcom/desktop-calendar/releases/latest/download/DesktopCalendar.exe"><img src="pictures/download.svg" height="52" alt="DesktopCalendar.exe 내려받기 (윈도우 컴퓨터용)"></a></p>
 
